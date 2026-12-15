@@ -1,0 +1,4 @@
+# A theme is not needed for this plain HTML site, but this satisfies GitHub Pages
+# when it asks for one. index.html is served exactly as it is.
+theme: jekyll-theme-minimal
+title: Anime Hero Shooter
