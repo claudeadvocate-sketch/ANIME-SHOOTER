@@ -1,0 +1,258 @@
+const IC={Defense:'▣',Assault:'✦',Support:'✚',Scout:'◉'};
+const IMG={
+ "yuji": {
+  "card": "assets/cards/yuji.webp",
+  "prof": "assets/profiles/yuji.webp",
+  "ic": [
+   "assets/icons/yuji-ability-1.png",
+   "assets/icons/yuji-ability-2.png",
+   "assets/icons/yuji-ability-3.png",
+   "assets/icons/yuji-ability-4.png",
+   "assets/icons/yuji-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/yuji-teamup-1.png",
+   "assets/icons/yuji-teamup-2.png"
+  ]
+ },
+ "nobara": {
+  "card": "assets/cards/nobara.webp",
+  "prof": "assets/profiles/nobara.webp",
+  "ic": [
+   "assets/icons/nobara-ability-1.png",
+   "assets/icons/nobara-ability-2.png",
+   "assets/icons/nobara-ability-3.png",
+   "assets/icons/nobara-ability-4.png",
+   "assets/icons/nobara-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/nobara-teamup-1.png"
+  ]
+ },
+ "gojo": {
+  "card": "assets/cards/gojo.webp",
+  "prof": "assets/profiles/gojo.webp",
+  "ic": [
+   "assets/icons/gojo-ability-1.png",
+   "assets/icons/gojo-ability-2.png",
+   "assets/icons/gojo-ability-3.png",
+   "assets/icons/gojo-ability-4.png",
+   "assets/icons/gojo-ability-5.png",
+   "assets/icons/gojo-ability-6.png"
+  ],
+  "tu": [
+   "assets/icons/gojo-teamup-1.png"
+  ]
+ },
+ "orihime": {
+  "card": "assets/cards/orihime.webp",
+  "prof": "assets/profiles/orihime.webp",
+  "ic": [
+   "assets/icons/orihime-ability-1.png",
+   "assets/icons/orihime-ability-2.png",
+   "assets/icons/orihime-ability-3.png",
+   "assets/icons/orihime-ability-4.png",
+   "assets/icons/orihime-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/orihime-teamup-1.png"
+  ]
+ },
+ "killua": {
+  "card": "assets/cards/killua.webp",
+  "prof": "assets/profiles/killua.webp",
+  "ic": [
+   "assets/icons/killua-ability-1.png",
+   "assets/icons/killua-ability-2.png",
+   "assets/icons/killua-ability-3.png",
+   "assets/icons/killua-ability-4.png",
+   "assets/icons/killua-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/killua-teamup-1.png"
+  ]
+ },
+ "luffy": {
+  "card": "assets/cards/luffy.webp",
+  "prof": "assets/profiles/luffy.webp",
+  "ic": [
+   "assets/icons/luffy-ability-1.png",
+   "assets/icons/luffy-ability-2.png",
+   "assets/icons/luffy-ability-3.png",
+   "assets/icons/luffy-ability-4.png",
+   "assets/icons/luffy-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/luffy-teamup-1.png",
+   "assets/icons/luffy-teamup-2.png"
+  ]
+ },
+ "chopper": {
+  "card": "assets/cards/chopper.webp",
+  "prof": "assets/profiles/chopper.webp",
+  "ic": [
+   "assets/icons/chopper-ability-1.png",
+   "assets/icons/chopper-ability-2.png",
+   "assets/icons/chopper-ability-3.png",
+   "assets/icons/chopper-ability-4.png",
+   "assets/icons/chopper-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/chopper-teamup-1.png"
+  ]
+ },
+ "robin": {
+  "card": "assets/cards/robin.webp",
+  "prof": "assets/profiles/robin.webp",
+  "ic": [
+   "assets/icons/robin-ability-1.png",
+   "assets/icons/robin-ability-2.png",
+   "assets/icons/robin-ability-3.png",
+   "assets/icons/robin-ability-4.png",
+   "assets/icons/robin-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/robin-teamup-1.png"
+  ]
+ },
+ "alphonse": {
+  "card": "assets/cards/alphonse.webp",
+  "prof": "assets/profiles/alphonse.webp",
+  "ic": [
+   "assets/icons/alphonse-ability-1.png",
+   "assets/icons/alphonse-ability-2.png",
+   "assets/icons/alphonse-ability-3.png",
+   "assets/icons/alphonse-ability-4.png",
+   "assets/icons/alphonse-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/alphonse-teamup-1.png"
+  ]
+ },
+ "levi": {
+  "card": "assets/cards/levi.webp",
+  "prof": "assets/profiles/levi.webp",
+  "ic": [
+   "assets/icons/levi-ability-1.png",
+   "assets/icons/levi-ability-2.png",
+   "assets/icons/levi-ability-3.png",
+   "assets/icons/levi-ability-4.png",
+   "assets/icons/levi-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/levi-teamup-1.png"
+  ]
+ }
+};
+const H=[
+{id:'yuji',n:'Yuji Itadori',t:'The Vessel',c:'Defense',s:'Brawler, Sustain',d:2,k:'虎',col:'#ff6a3d',a:'Jujutsu Kaisen',
+ov:'A cheerful, bone-tough teenager who swallowed a cursed finger and now shares his body with the King of Curses. Yuji holds the frontline with relentless punches, perfectly timed Black Flashes, and a stubborn refusal to stay down.',
+q:'“Hit me with your best shot. I’ve got a really thick skull!”',hp:'650',ar:'None',sp:'6.0 m/s',mv:'Double jump, wall-bounce',
+ab:[['LMB','Divergent Fist','Melee combo · 35 per hit, +25 delayed on 3rd · 0.45 s · 3 m','The third punch lands twice, punishing enemies who back off.'],
+['RMB','Cursed Guard','Stance · blocks 60% frontal · hold 3 s · 6 s cooldown','Blocked damage becomes Cursed Charge (max 100), which adds to his next Black Flash.'],
+['Shift','Rushing Impact','Mobility · 60 damage + knockback · 12 m · 8 s cooldown','A reckless sprint-and-slam that hits the first enemy in his path.'],
+['E','Black Flash','Damage · next melee within 2 s deals 120 · 10 s cooldown','Land it within 0.2 s of the third punch for 180 damage and a 100 overshield.'],
+['Q','Vessel Unleashed','3,400 energy · 8 s · 1.5 s cast · 10 m cone','Sukuna surfaces: +400 Cursed Skin, 20% faster, and punches fire 60-damage Dismantle slashes. Counter: any stun during the cast cancels it, and breaking the Cursed Skin ends it early.']],
+ps:[['Stubborn Soul','Once every 30 s, lethal damage leaves Yuji at 50 health and grants 30% lifesteal for 3 s.'],['Hand-to-Hand Specialist','Melee hits generate 15% more ultimate energy.']],
+tu:[['Resonance Flash','nobara','Attacker','Black Flash on a Resonance-marked enemy detonates Hairpin at +50% damage and cuts its cooldown by 3 s.'],['Shield Maiden’s Blessing','orihime','Receiver','Inside Santen Kesshun: Cursed Guard has no time limit, Black Flash cooldown is halved, and healing on him is 20% stronger.']],
+pl:['Durable, self-sufficient, hard to dive, great at holding objectives.','Little range, so poke and kiting wear him down.','Melee flankers and close-quarters brawls.','Long-range snipers and crowd control that pulls him off the point.']},
+{id:'nobara',n:'Nobara Kugisaki',t:'The Resonant Nail',c:'Assault',s:'Zoning, Burst',d:3,k:'釘',col:'#ff7fc4',a:'Jujutsu Kaisen',
+ov:'A fearless sorcerer who traded her quiet hometown for the big city and never looked back. With a hammer, a pouch of nails, and a straw doll, she turns every wound she inflicts into a chain reaction.',
+q:'“Don’t blink. Pretty things hurt the most.”',hp:'250',ar:'None',sp:'6.0 m/s',mv:'Double jump',
+ab:[['LMB','Nail Flick','Projectile · 20 per nail (headshot ×2) · 6/s · 24 ammo · 1.6 s reload · 40 m','Against a marked enemy, nails embed instead of passing through, stacking toward Hairpin.'],
+['RMB','Resonance Nail','Projectile · 70 damage · 9 s cooldown · 45 m · mark lasts 6 s','A heavy hammered nail that marks one target with Resonance.'],
+['Shift','Doll Swap','Mobility · 9 s cooldown · 20 m throw · doll 100 health, 4 s','Recast to swap places with the doll, leaving enemies shooting at an empty spot.'],
+['E','Hairpin','Damage · 40 + 15 per nail (max 190) · 7 s cooldown · 40 m','Detonates every nail embedded in the marked enemy. The more nails first, the harder the blast.'],
+['Q','Total Resonance','3,400 energy · 1.2 s cast · 8 s · 35 m','Marks up to 6 enemies; each takes 30% of damage dealt to the others, and Hairpin detonates all with no cooldown. Counter: break line of sight for 2 s to lose the mark, or stun the cast.']],
+ps:[['Barbed Wound','Embedded nails bleed for 4 damage per second each (max 10 nails).']],
+tu:[['Resonance Flash','yuji','Anchor','Black Flash on a Resonance-marked enemy detonates Hairpin at +50% damage and cuts its cooldown by 3 s.']],
+pl:['Strong burst, excellent at punishing positioning, flexible escape with Doll Swap.','Low health, ammo-hungry, needs her mark to land.','Slow tanks and stationary shooters.','Fast flankers who dive her.']},
+{id:'gojo',n:'Satoru Gojo',t:'The Limitless Sorcerer',c:'Scout',s:'Control, Intel',d:5,k:'無',col:'#4fc3ff',a:'Jujutsu Kaisen',
+ov:'A teacher with a blindfold, a grin, and the Six Eyes that read every flow of energy on the battlefield. He bends space itself to scout, pull, push, and trap, but his kit rewards only players who can track everything at once.',
+q:'“Relax. I’ve already seen how this ends.”',hp:'325',ar:'None',sp:'6.5 m/s',mv:'Hover (hold jump up to 3 s)',
+ab:[['LMB','Cursed Pulse','Hitscan · 32 damage · 3/s · 12 ammo · 1.5 s reload · 50 m','Clean precision shots with slight aim assist toward enemies revealed by Six Eyes Scan.'],
+['RMB','Reversal, Blue','Projectile · 60 over 1.5 s · 5 m pull · 8 s cooldown','A slow orb that drags enemies out of cover and into the team’s crosshairs.'],
+['Shift','Limitless Blink','Mobility · 15 m · 2 charges · 8 s recharge each','Steps through space, passing through allies and enemies alike.'],
+['E','Reversal, Red','Damage · 80 + 10 m knockback · 20 m · 12 s cooldown','A repulsive blast that clears a point or launches an enemy off an edge.'],
+['F','Six Eyes Scan','Intel · 30 m through walls · 4 s · 0.6 s cast · 14 s cooldown','Shows the whole team enemy position, health, ultimate charge and cooldowns. Revealed enemies see a blue iris icon; stealthed ones show only within 8 m.'],
+['Q','Domain Expansion: Unlimited Void','4,000 energy · 1.2 s cast · 6 s · 12 m radius','Enemies inside cannot attack or use abilities, move 50% slower, and take 15% more damage. Counter: Gojo is stationary and loses Infinity; killing him ends it.']],
+ps:[['Infinity','Enemy projectiles slow by 30% within 3 m, and melee attacks against him deal 20% less damage.'],['Six Eyes','Enemy weak points within 25 m glow for Gojo only, and his critical hits deal 15% bonus damage.']],
+tu:[['White-Haired Prodigies','killua','Anchor','When Killua’s Godspeed Dash passes through Blue’s pull zone, each pulled enemy takes 80 lightning damage (once per Blue), Blue’s cooldown drops 2 s, and Killua gains 1 Static per enemy hit.']],
+pl:['Best intel in the roster, great map control, strong combos with Red and Blue.','Steep learning curve, average health, exposed during the ultimate cast.','Stealth heroes and enemies who hide behind cover.','Sustained dive pressure with no space to Blink.']},
+{id:'orihime',n:'Orihime Inoue',t:'Maiden of the Six Fairies',c:'Support',s:'Healing, Barrier',d:3,k:'癒',col:'#ffc24d',a:'Bleach',
+ov:'A gentle high schooler whose hairpins hold six fairy spirits that reject harm itself. She heals, shields, and when pushed, strikes back with surprising force.',
+q:'“Everyone’s coming home today. That’s a promise!”',hp:'250',ar:'Fairy Guard (150)',sp:'5.8 m/s',mv:'Double jump',
+ab:[['LMB','Soten Kisshun, Healing Rikka','Healing beam · 90 per second · 20 m · single-ally lock-on','The fairies surround an ally in a golden glow while she holds the beam.'],
+['RMB','Tsubaki','Projectile · 60 damage · 70 m/s · 5 s cooldown','A flaming bolt that gives Orihime a way to defend herself.'],
+['Shift','Santen Kesshun','Barrier · blocks 450 in three 150 layers · 4 m · 8 s · 14 s cooldown','A triple-layered dome that blocks incoming projectiles. Allied shots pass out freely.'],
+['E','Rejection Field','Healing zone · 60 per second · 5 m · 5 s · 12 s cooldown','Heals allies and cleanses debuffs on entry.'],
+['Q','Soten Kisshun, Rejection of Fate','4,200 energy · 1.5 s cast · 8 s · 15 m radius','Allies heal 120 per second, and allies who die inside revive after 3 s at 50% health (once each per cast). Counter: she is stationary and unshielded; killing her ends it.']],
+ps:[['Fairy Guard','Six fairies orbit her, each absorbing 25 damage and recharging after 6 s.'],['Compassion','Overhealing an ally to full spreads 50% of the excess to the nearest ally.']],
+tu:[['Shield Maiden’s Blessing','yuji','Anchor','While Yuji stands inside Santen Kesshun, his Cursed Guard has no time limit, Black Flash cooldown is halved, and her healing on him is 20% stronger.']],
+pl:['Reliable single-target healing, strong zone control, and a game-changing ultimate.','Fragile and slow, with a long ultimate cast.','Poke-heavy teams and sustained brawls.','Flankers and burst damage that can focus her down.']},
+{id:'killua',n:'Killua Zoldyck',t:'The Lightning Assassin',c:'Assault',s:'Mobility, Burst',d:4,k:'雷',col:'#a98bff',a:'Hunter x Hunter',
+ov:'A prodigy raised from birth to kill, now fighting for his friends instead. He combines assassin reflexes with electricity coursing through his body, striking so fast that the afterimage is all that remains.',
+q:'“Too slow. You were already done before you noticed.”',hp:'250',ar:'None',sp:'7.0 m/s',mv:'Double jump, wall-run (up to 3 s)',
+ab:[['LMB','Claw Slashes','Melee combo · 30 per hit (3-hit chain) · 0.35 s · 2.5 m','Fast claw strikes. Each hit builds 1 Static stack (max 5, decays after 4 s).'],
+['RMB','Yo-Yo Throw','Projectile · 50, bounces once for 25 within 6 m · 20% slow for 2 s · 25 m · 5 s cooldown','A weighted yo-yo that tags and slows, setting up his dive.'],
+['Shift','Godspeed Dash','Mobility · 14 m (+1 m per Static) · 2 charges · 6 s each','Vanishes and reappears elsewhere, leaving a lightning line that deals 40 damage.'],
+['E','Thunderbolt','Damage · 70, chains to 2 enemies within 8 m for 35 · 20 m · 8 s cooldown','Consumes all Static stacks, adding 10 damage per stack.'],
+['Q','Lightning Fang','3,600 energy · 6 s','Moves 60% faster and leaves afterimages. His first hit on each enemy deals 150, or 250 below 30% health. Counter: shield domes block the first hit, and any stun cancels it.']],
+ps:[['Assassin’s Constitution','Slow and stun durations on Killua are reduced by 30%.'],['Static Build-up','Sprinting grants 1 Static stack every 2 s.']],
+tu:[['White-Haired Prodigies','gojo','Attacker','When Killua’s Godspeed Dash passes through Blue’s pull zone, each pulled enemy takes 80 lightning damage (once per Blue), Blue’s cooldown drops 2 s, and Killua gains 1 Static per enemy hit.']],
+pl:['Extreme mobility, strong burst, great at picking off isolated targets.','Very low health and a reliance on his stack-building rhythm.','Backline supports and isolated snipers.','Close-range crowd control and shield domes.']},
+{id:'luffy',sn:'Luffy',n:'Monkey D. Luffy',t:'The Rubber Captain',c:'Defense',s:'Brawler, Disruptor',d:3,k:'麦',col:'#ff4d4d',a:'One Piece',
+ov:'A grinning captain with a body made of rubber and a crew he will never leave behind. He stretches across the map to land punches, bounces bullets back at their owners, and swells into a walking wall when things get serious.',
+q:'“Nobody touches my crew while I’m still standing!”',hp:'625',ar:'None',sp:'6.0 m/s',mv:'Double jump, rubber bounce (jump off walls)',
+ab:[['LMB','Gum-Gum Pistol','Stretching melee · 45 per punch · 0.55 s · 9 m','His fist hits the first enemy in line. Every third punch reaches 3 m farther and knocks the target back.'],
+['RMB','Gum-Gum Balloon','Stance · blocks frontal damage, bounces projectiles at 50% · hold 2.5 s · 7 s cooldown','Shots hit, stretch, and ricochet toward whoever fired them.'],
+['Shift','Gum-Gum Rocket','Mobility · grapple terrain or an ally up to 20 m · enemy within 12 m takes 60 + knockback · 9 s cooldown','Stretch, anchor, and fling into the middle of the fight.'],
+['E','Gear Second','Self-buff · +30% attack speed, +20% move speed · 5 s · Pistol +2 m · 12 s cooldown','Faster and fiercer, but he takes 10% more damage while active.'],
+['Q','Gear Fourth, Tankman','3,600 energy · 1.0 s cast · 10 s · 5 m slam','Gains 500 Bounce Armor; Pistol launches enemies and Rocket range doubles. Counter: hitbox +30%, breaking the armor ends it, and he is Spent for 3 s after (30% slower, no abilities).']],
+ps:[['Rubber Body','Immune to lightning damage and takes 15% less projectile damage.'],['Captain’s Presence','Allies within 10 m take 8% less damage.']],
+tu:[['Strawhat Combo','robin','Attacker','Gum-Gum Pistol on an enemy pinned by Clutch deals 50% more damage, launches them 6 m, and cuts Clutch’s cooldown by 3 s.'],['Doctor’s Orders','chopper','Receiver','While Luffy has Guard Point’s shield, Gear Second lasts 2 s longer and he gains 15% lifesteal.']],
+pl:['Huge reach for a tank, bounces projectiles, immune to lightning, strong at disrupting backlines.','Gear Second and the Spent window punish bad timing, and he is a big target in ultimate form.','Projectile shooters and lightning heroes such as Killua.','Beam and hitscan damage his balloon cannot bounce, and heroes who kite outside his reach.']},
+{id:'chopper',sn:'Chopper',n:'Tony Tony Chopper',t:'The Little Doctor',c:'Support',s:'Healing, Buff',d:3,k:'医',col:'#ff9cb8',a:'One Piece',
+ov:'A reindeer who ate a Devil Fruit, became a doctor, and now carries a bag of remedies bigger than he is. He patches up allies with darts and shields, studies enemies to expose their weak points, and transforms into something enormous when the team is in trouble.',
+q:'“Nobody dies on my watch. I’m a doctor!”',hp:'250',ar:'None',sp:'6.5 m/s',mv:'Double jump, small hitbox',
+ab:[['LMB','Medicine Darts','Projectile · heals 60 per dart on allies, 25 damage on enemies · 3/s · 12 ammo · 1.5 s reload · 35 m','Thrown medicine pellets that restore allies and sting enemies.'],
+['RMB','Horn Point','Mobility · 70 damage + knockback · 12 m charge · 8 s cooldown','Escape danger, or shove an enemy off his teammate.'],
+['Shift','Guard Point','Shield · 150-health Guard Fur on an ally within 20 m · 6 s · 10 s cooldown','A thick coat of fur absorbs the next hits.'],
+['E','Brain Point','Debuff · allies deal 15% more damage to the target and weak points glow · 6 s · 30 m · 11 s cooldown','Reads one enemy like a patient chart and tells the team where to aim.'],
+['Q','Monster Point','3,800 energy · 1.0 s cast · 8 s · 4 m smash','Gains 700 Bonus Health; punches deal 120 area damage and allies within 8 m heal for 20% of it. Counter: no healing or abilities while transformed, a stun cancels the cast, and he is Exhausted for 2 s after.']],
+ps:[['Doctor’s Eye','Allies below 40% health glow through walls for Chopper.'],['Hide and Heal','After 4 s without taking damage, Chopper regenerates 40 health per second.']],
+tu:[['Doctor’s Orders','luffy','Anchor','While Luffy has Guard Point’s shield, Gear Second lasts 2 s longer and he gains 15% lifesteal.']],
+pl:['Flexible healer who can also shield and buff, hard to hit thanks to a tiny hitbox, strong ultimate for brawls.','Low health, ammo-limited, loses support power while in Monster Point.','Poke teams and brawls where allies stay grouped.','Flankers and snipers that can pick him off the backline.']},
+{id:'robin',sn:'Robin',n:'Nico Robin',t:'The Blooming Scholar',c:'Scout',s:'Intel, Control',d:4,k:'花',col:'#2dd4bf',a:'One Piece',
+ov:'A calm archaeologist whose Devil Fruit lets her sprout eyes, ears, and arms from any surface, turning the whole map into her own senses. She watches first, pins the right target, and ends fights with a single crushing grip.',
+q:'“Everything you hide leaves a trace. I just read it.”',hp:'275',ar:'None',sp:'6.2 m/s',mv:'Double jump, surface climb (hold jump near walls)',
+ab:[['LMB','Mil Fleur Strikes','Hitscan · 28 damage · 3.5/s · 14 ammo · 1.6 s reload · 45 m','Rapid sprouted hands strike a target from anywhere in view.'],
+['RMB','Clutch','Crowd control · pins 1 s, then 40% slow for 2 s · 30 m · 9 s cooldown','A merciless grip that holds a target in place for the team to finish.'],
+['Shift','Sprout Swing','Mobility · grapple any surface up to 18 m · 2 charges · 7 s each','Grows handholds exactly where she needs them.'],
+['E','Ojo Fleur','Sensor · floating eye within 40 m reveals enemies through walls in 15 m · 30 health · 8 s · 14 s cooldown','The whole team sees position, health and ultimate charge. The eye is visible and can be shot down; revealed enemies get a faint ripple.'],
+['Q','Demonio Fleur, Gigantesco Mano','4,000 energy · 1.2 s cast · 5 s · 10 m radius','A giant spectral body grabs up to 3 enemies, pinning them for 3 s and dealing 100 damage. Counter: the cast is telegraphed, a stun cancels it, and killing her ends the grip.']],
+ps:[['Sprouted Ears','Enemy footsteps within 20 m show as faint ripples for Robin only.'],['Archaeologist’s Mind','Enemies revealed by Ojo Fleur also show their ultimate charge.']],
+tu:[['Strawhat Combo','luffy','Anchor','Luffy’s Gum-Gum Pistol on an enemy pinned by Clutch deals 50% more damage, launches them 6 m, and cuts Clutch’s cooldown by 3 s.']],
+pl:['Excellent map intel, reliable pick-and-pin tools, strong at denying flanks.','Fragile eye, low damage output, relies on teammates to capitalize on pins.','Hiding snipers and stealth flankers.','Fast dive heroes who ignore her eye and punish her low health.']},
+{id:'alphonse',n:'Alphonse Elric',t:'The HollowArmor',c:'Defense',s:'Barrier, Zoning',d:3,k:'鉄',col:'#b8c4d6',a:'Fullmetal Alchemist',
+ov:'A gentle soul bound to a towering suit of armor, who rebuilds the battlefield with a clap of his hands. He raises walls, spikes, and fortresses to shield his team, and no one is more stubborn about keeping them safe.',
+q:'“Stand behind me. Nothing gets through.”',hp:'550',ar:'HollowArmor (150)',sp:'5.5 m/s',mv:'Heavy hop (single jump, no double jump)',
+ab:[['LMB','Iron Fist','Melee combo · 45 per hit (3-hit chain) · 0.55 s · 3 m','Slow, heavy punches that hit like falling anvils.'],
+['RMB','Transmute Wall','Barrier · wall 6 m wide, 3 m tall · 400 health · 8 s · max 2 · 10 s cooldown','A single clap and cover rises out of the ground.'],
+['Shift','Reconstruct','Recovery · restores 100 armor over 2 s while rooted · 10 s cooldown','Al pieces his armor back together, plate by plate.'],
+['E','Spike Line','Damage / control · 65 damage + 1 s launch · 14 m · 8 s cooldown','Stone spikes break up a push and open enemies to follow-up fire.'],
+['Q','Great Fortress','3,800 energy · 1.5 s cast · 8 s · 10 m radius','Raises a ring of stone walls (800 total health); allies inside take 25% less damage and enemies cannot enter without breaking through. Counter: Al is immobile during the cast, and focused fire destroys the walls.']],
+ps:[['HollowArmor','Headshot damage is reduced by 25% and he is immune to bleed and poison, but healing he receives is 20% weaker.'],['Equivalent Exchange','When an enemy destroys one of his walls, Al gains 50 armor.']],
+tu:[['Walls and Wires','levi','Anchor','Levi can grapple Al’s walls and spikes. Hooking one gives Levi +20% speed for 3 s, refunds 1 s of grapple recharge, and adds 30 damage to his next slash.']],
+pl:['Strong terrain control, durable, great at protecting teammates and creating chokepoints.','Slow, no double jump, limited healing, vulnerable to headshot-free burst from the sides.','Poke teams and heroes who rely on open sightlines.','Flankers who ignore the walls and heroes with wall-breaking burst.']},
+{id:'levi',n:'Levi Ackerman',t:'Humanity’s Strongest Soldier',c:'Assault',s:'Flanking, Precision',d:4,k:'刃',col:'#6fcf6f',a:'Attack on Titan',
+ov:'A cold, spotless soldier who fights with twin blades and vertical maneuvering gear, cutting through enemies in a blur of steel and wire. He rewards patience and positioning, and wastes no motion.',
+q:'“Keep your head down and your blades sharp. I’ll do the rest.”',hp:'275',ar:'None',sp:'6.8 m/s',mv:'Double jump, ODM gear grapple',
+ab:[['LMB','Twin Blades','Melee combo · 38 per slash (4-hit chain) · 0.3 s · 3 m','Fast, clean slashes. Blades dull after 40 hits, dealing 25% less damage until swapped (1.0 s).'],
+['RMB','Spin Slash','Damage / mobility · 70 in a 4 m radius · 6 m spinning dash · 7 s cooldown','The dash cannot be interrupted by knockback.'],
+['Shift','ODM Grapple','Mobility · 25 m · 30 m/s reel · 2 charges · 8 s each','Anchors to any surface or enemy; hooking an enemy slams him into them for 30 damage.'],
+['E','Nape Cut','Damage · next slash on an enemy’s back or side deals 120 · 3 s window · 8 s cooldown','A precise strike at the weakest point. A kill refunds one Grapple charge.'],
+['Q','Humanity’s Strongest, Blade Storm','3,500 energy · 5 s · 20 m','Marks up to 4 enemies and slashes each three times for 80 (240 total); the first must be in line of sight. Counter: any stun cancels it, shield domes block the first hit, and Levi is exposed when it ends.']],
+ps:[['Ackerman Reflexes','While grappling or airborne, Levi takes 15% less projectile damage.'],['Blade Wear','Blades dull after 40 hits and deal 25% less damage until swapped.']],
+tu:[['Walls and Wires','alphonse','Attacker','Hooking an Al wall or spike gives Levi +20% speed for 3 s, refunds 1 s of grapple recharge, and adds 30 damage to his next slash.']],
+pl:['Excellent flanker, rewards positioning, deadly to isolated targets.','Low health, relies on terrain to move, blade dulling punishes button-mashing.','Backline supports and enemies who turn their backs.','Open maps with nothing to hook and heroes with area crowd control.']}];
