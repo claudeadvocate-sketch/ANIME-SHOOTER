@@ -157,6 +157,20 @@ const IMG={
    "assets/icons/naruto-teamup-1.png",
    "assets/icons/naruto-teamup-2.png"
   ]
+ },
+ "hinata": {
+  "card": "assets/cards/hinata.webp",
+  "prof": "assets/profiles/hinata.webp",
+  "ic": [
+   "assets/icons/hinata-ability-1.png",
+   "assets/icons/hinata-ability-2.png",
+   "assets/icons/hinata-ability-3.png",
+   "assets/icons/hinata-ability-4.png",
+   "assets/icons/hinata-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/hinata-teamup-1.png"
+  ]
  }
 };
 const H=[
