@@ -199,6 +199,21 @@ const IMG={
   "tu": [
    "assets/icons/rengoku-teamup-1.png"
   ]
+ },
+ "frieren": {
+  "card": "assets/cards/frieren.webp",
+  "prof": "assets/profiles/frieren.webp",
+  "ic": [
+   "assets/icons/frieren-ability-1.png",
+   "assets/icons/frieren-ability-2.png",
+   "assets/icons/frieren-ability-3.png",
+   "assets/icons/frieren-ability-4.png",
+   "assets/icons/frieren-ability-5.png",
+   "assets/icons/frieren-ability-6.png"
+  ],
+  "tu": [
+   "assets/icons/frieren-teamup-1.png"
+  ]
  }
 };
 const H=[
