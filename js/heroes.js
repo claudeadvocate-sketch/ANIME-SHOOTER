@@ -171,6 +171,20 @@ const IMG={
   "tu": [
    "assets/icons/hinata-teamup-1.png"
   ]
+ },
+ "tsunade": {
+  "card": "assets/cards/tsunade.webp",
+  "prof": "assets/profiles/tsunade.webp",
+  "ic": [
+   "assets/icons/tsunade-ability-1.png",
+   "assets/icons/tsunade-ability-2.png",
+   "assets/icons/tsunade-ability-3.png",
+   "assets/icons/tsunade-ability-4.png",
+   "assets/icons/tsunade-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/tsunade-teamup-1.png"
+  ]
  }
 };
 const H=[
