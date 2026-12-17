@@ -185,6 +185,20 @@ const IMG={
   "tu": [
    "assets/icons/tsunade-teamup-1.png"
   ]
+ },
+ "rengoku": {
+  "card": "assets/cards/rengoku.webp",
+  "prof": "assets/profiles/rengoku.webp",
+  "ic": [
+   "assets/icons/rengoku-ability-1.png",
+   "assets/icons/rengoku-ability-2.png",
+   "assets/icons/rengoku-ability-3.png",
+   "assets/icons/rengoku-ability-4.png",
+   "assets/icons/rengoku-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/rengoku-teamup-1.png"
+  ]
  }
 };
 const H=[
