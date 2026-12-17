@@ -54,7 +54,7 @@ function home(){
  <div class="chips">${cl.map(c=>`<button class="chip" aria-pressed="${c===F}" data-c="${c}">${c==='All'?'All heroes':IC[c]+' '+c}</button>`).join('')}</div>
  <div class="grid">${H.filter(h=>F==='All'||h.c===F).map((h,i)=>`<a class="card" href="#${h.id}" style="--c:${h.col};--i:${i}">${IMG[h.id]?`<img class="art" src="${IMG[h.id].card}" alt="">`:`<span class="kj">${h.k}</span>`}<span class="lb"><b>${h.n}</b><span>${IC[h.c]} ${h.c} · ${h.a}</span></span></a>`).join('')}</div>`;
  $.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{F=b.dataset.c;home()});
- $.querySelectorAll('.card').forEach(c=>bind(c,c.getAttribute('href').slice(1)));
+ $.querySelectorAll('.card').forEach(c=>{c.insertAdjacentHTML('beforeend','<i class="rg"></i>');bind(c,c.getAttribute('href').slice(1))});
 }
 function prof(h){
  const I=IMG[h.id]||{},mk=m=>`-webkit-mask-image:url(${m});mask-image:url(${m})`;
