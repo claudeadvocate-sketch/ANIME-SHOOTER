@@ -68,7 +68,7 @@ function prof(h){
  <div class="box"><b>Movement</b>${h.mv}</div>
  <h3>Abilities</h3>${g(h.ab)}
  <h3>Passives</h3><div class="two">${h.ps.map(p=>`<div class="box"><b>${p[0]}</b>${p[1]}</div>`).join('')}</div>
- <h3>Team-up abilities</h3>${h.tu.map((t,i)=>{const m=(I.tu||[])[i];return `<a class="tu${m?' wi':''}" href="#${t[1]}" style="--c:${by(t[1]).col}">${m?`<span class="gl"><span class="ic" style="${mk(m)}"></span></span>`:''}<div><b>${t[0]}</b> with ${by(t[1]).n} (${h.sn||h.n.split(' ')[0]} is ${t[2]})<p style="margin:4px 0 0;color:#d6d9ff">${t[3]}</p></div></a>`}).join('')}
+ <h3>Team-up abilities</h3>${h.tu.map((t,i)=>{const m=(I.tu||[])[i];return `<a class="tu${m?' wi':''}" ${by(t[1])?`href="#${t[1]}" `:''}style="--c:${(by(t[1])||h).col}">${m?`<span class="gl"><span class="ic" style="${mk(m)}"></span></span>`:''}<div><b>${t[0]}</b> with ${(by(t[1])||{n:t[1][0].toUpperCase()+t[1].slice(1)}).n} (${h.sn||h.n.split(' ')[0]} is ${t[2]})<p style="margin:4px 0 0;color:#d6d9ff">${t[3]}</p></div></a>`}).join('')}
  <h3>Playstyle</h3><div class="two">${h.pl.map((p,i)=>`<div class="box"><b>${L[i]}</b>${p}</div>`).join('')}</div></div></div>
  <nav class="strip" aria-label="Switch hero">${H.map(x=>`<a href="#${x.id}" style="--c:${x.col}"${x.id===h.id?' aria-current="page"':''}>${x.sn||x.n.split(' ')[0]}</a>`).join('')}</nav>`;
 }

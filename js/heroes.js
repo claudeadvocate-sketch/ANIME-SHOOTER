@@ -142,6 +142,21 @@ const IMG={
   "tu": [
    "assets/icons/levi-teamup-1.png"
   ]
+ },
+ "naruto": {
+  "card": "assets/cards/naruto.webp",
+  "prof": "assets/profiles/naruto.webp",
+  "ic": [
+   "assets/icons/naruto-ability-1.png",
+   "assets/icons/naruto-ability-2.png",
+   "assets/icons/naruto-ability-3.png",
+   "assets/icons/naruto-ability-4.png",
+   "assets/icons/naruto-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/naruto-teamup-1.png",
+   "assets/icons/naruto-teamup-2.png"
+  ]
  }
 };
 const H=[
@@ -255,4 +270,63 @@ ab:[['LMB','Twin Blades','Melee combo · 38 per slash (4-hit chain) · 0.3 s · 
 ['Q','Humanity’s Strongest, Blade Storm','3,500 energy · 5 s · 20 m','Marks up to 4 enemies and slashes each three times for 80 (240 total); the first must be in line of sight. Counter: any stun cancels it, shield domes block the first hit, and Levi is exposed when it ends.']],
 ps:[['Ackerman Reflexes','While grappling or airborne, Levi takes 15% less projectile damage.'],['Blade Wear','Blades dull after 40 hits and deal 25% less damage until swapped.']],
 tu:[['Walls and Wires','alphonse','Attacker','Hooking an Al wall or spike gives Levi +20% speed for 3 s, refunds 1 s of grapple recharge, and adds 30 damage to his next slash.']],
-pl:['Excellent flanker, rewards positioning, deadly to isolated targets.','Low health, relies on terrain to move, blade dulling punishes button-mashing.','Backline supports and enemies who turn their backs.','Open maps with nothing to hook and heroes with area crowd control.']}];
+pl:['Excellent flanker, rewards positioning, deadly to isolated targets.','Low health, relies on terrain to move, blade dulling punishes button-mashing.','Backline supports and enemies who turn their backs.','Open maps with nothing to hook and heroes with area crowd control.']},
+{id:'naruto',n:'Naruto Uzumaki',t:'The Whirlwind Shinobi',c:'Assault',s:'Burst, Deception',d:3,k:'渦',col:'#ffe14d',a:'Naruto',
+ov:'A loud, stubborn shinobi who never stopped chasing his dream, powered by a fox spirit’s chakra that burns hotter the harder he is pushed. He floods the map with shadow clones, swaps places at the last second, and ends fights with a spinning Rasengan.',
+q:'“Watch me. I’m just getting started!”',hp:'275',ar:'None',sp:'6.3 m/s',mv:'Double jump, chakra run (hold sprint to run up walls for 2 s)',
+ab:[['LMB','Kunai Barrage','Projectile · 24 per kunai · 4/s · 16 ammo · 1.5 s reload · 35 m','Rapid kunai throws. Every hit adds 5 Chakra (max 100), which powers up Rasengan.'],
+['RMB','Rasengan','Charged melee lunge · 70 + 0.5 per Chakra spent (max 120) · 0.8 s charge · 6 m lunge · 8 s cooldown','A spinning sphere of chakra driven through the target. Build Chakra first and it lands much harder.'],
+['Shift','Shadow Clone Jutsu','Summon · 2 clones for 6 s, 12 damage per kunai hit · clone health 40 · 12 s cooldown','Clones draw fire, flank targets, and build Chakra whenever they land hits.'],
+['E','Substitution Jutsu','Mobility · teleports 10 m in any direction, leaving a log · 10 s cooldown','Cast within 0.3 s of taking damage and that hit is negated by the log.'],
+['Q','Nine-Tails Chakra Cloak','3,600 energy · 1.2 s cast · 8 s · 15 m thrown range','+30% move speed and 150 temporary health; a clone spawns every 3 s and Rasengan becomes Rasenshuriken (150 in a 5 m radius, knockback). Counter: breaking the temporary health ends it, a stun cancels the wind-up, and he is Drained for 3 s after.']],
+ps:[['Never Give Up','Once every 30 s, dropping below 25% health grants +20% damage and +15% movement speed for 4 s.'],['Jinchuriki Vitality','Regenerates 10 health per second after 4 s without taking damage.']],
+tu:[['Byakugan and Rasengan','hinata','Attacker','Rasengan on a Byakugan-marked enemy deals +30% damage and stuns for 0.8 s, and Hinata gains 10% ultimate energy when it lands.'],['Hokage’s Blessing','tsunade','Receiver','While Naruto stands inside Katsuyu’s healing zone, his clones have 50% more health, his Rasengan cooldown is reduced by 20%, and he heals for 15% of the damage Rasengan deals.']],
+pl:['Unpredictable, strong burst, clones create constant pressure and confusion.','Low health, and his damage depends on building Chakra first.','Heroes who rely on tracking a single target.','Area damage that wipes out clones, and hitscan snipers.']},
+{id:'hinata',n:'Hinata Hyuga',t:'The Gentle Fist Seer',c:'Scout',s:'Intel, Disruption',d:4,k:'眼',col:'#7d8cff',a:'Naruto',
+ov:'A soft-spoken heiress whose Byakugan sees through walls, bodies, and illusions. She tracks every flow of chakra on the field and strikes the points that shut an enemy down.',
+q:'“I won’t look away, not from them and not from you.”',hp:'275',ar:'None',sp:'6.4 m/s',mv:'Double jump, short air dash',
+ab:[['LMB','Gentle Fist','Melee combo · 32 per hit (3-hit chain) · 0.4 s · 2.5 m','Each hit applies Chakra Disruption, cutting the target’s ultimate energy gain by 15% for 3 s.'],
+['RMB','Air Palm','Projectile · 45 damage · 4 m knockback · 20 m · 6 s cooldown','A compressed palm thrust that sends out a shockwave from range.'],
+['Shift','Rotation','Defensive · chakra dome 3 m radius blocks projectiles and deflects melee · 1.5 s · 10 s cooldown','A whirling barrier that turns aside everything thrown at her.'],
+['E','Byakugan','Vision · reveals enemies through walls within 40 m for Hinata · 6 s · 14 s cooldown','Any enemy she strikes while active is revealed to the whole team for 5 s (position, health, cooldowns). Enemies are not told until struck; marked ones see a pale violet outline.'],
+['Q','Eight Trigrams, Sixty-Four Palms','3,800 energy · 1.0 s cast · 4 s · 8 m radius','Enemies inside cannot use abilities, are slowed 30% and take 200 damage total. Counter: she is rooted, enemies can step outside, and a stun cancels the cast.']],
+ps:[['Byakugan Sight','Enemy health bars within 12 m are visible through walls for Hinata only.'],['360° Awareness','Backstab and flank bonus damage against Hinata is reduced by 50%.']],
+tu:[['Byakugan and Rasengan','naruto','Anchor','Naruto’s Rasengan on a Byakugan-marked enemy deals +30% damage and stuns for 0.8 s, and Hinata gains 10% ultimate energy when it lands.']],
+pl:['Excellent close-range intel, strong disruption of ultimate charge, rewards patient positioning.','Needs to be close to be effective, low health, short Byakugan window.','Stealth heroes and heroes who build ultimate energy quickly.','Long-range heroes who keep her at a distance.']},
+{id:'tsunade',n:'Tsunade',t:'The Legendary Medic',c:'Support',s:'Healing, Bruiser',d:3,k:'賭',col:'#bb5cff',a:'Naruto',
+ov:'A legendary medic with monstrous strength and a gambler’s nerve. Tsunade keeps her team on their feet with palm-healing chakra, and when anyone threatens them, she punches the ground hard enough to crack it.',
+q:'“Heal first, punch second. The order is up to you.”',hp:'300',ar:'None',sp:'5.8 m/s',mv:'Double jump',
+ab:[['LMB','Mystical Palm','Healing beam · 100 per second · 12 m · single-ally lock-on','Chakra-infused palms close wounds as long as she holds the beam.'],
+['RMB','Heavenly Fist','Melee · 90 damage + knockback · 3 m · 6 s cooldown','One monstrous punch that sends an enemy flying away from her team.'],
+['Shift','Katsuyu','Healing zone · slug sticks to a surface, heals allies within 8 m for 40 per second · 6 s · 12 s cooldown','A giant slug splits to tend to everyone around her.'],
+['E','Creation Rebirth','Burst heal · restores 250 health to an ally within 15 m and cleanses debuffs · costs her 80 health · 14 s cooldown','A powerful technique that heals at a personal cost.'],
+['Q','Strength of a Hundred Seal','4,000 energy · 1.2 s cast · 8 s · 12 m radius','Gains 400 temporary health and doubles her healing; allies within 12 m regenerate 80 per second, and each punch heals allies within 6 m for 30. Counter: slow, glowing cast, breaking the temporary health ends it, and she is Exhausted for 3 s after (no healing).']],
+ps:[['Master Medic','Healing allies below 40% health is 20% stronger.'],['Heavy Hand','Her punches heal Tsunade for 10% of the damage they deal.']],
+tu:[['Hokage’s Blessing','naruto','Anchor','While Naruto stands inside Katsuyu’s healing zone, his shadow clones have 50% more health, his Rasengan cooldown is reduced by 20%, and he heals for 15% of the damage Rasengan deals.']],
+pl:['Strong sustained and burst healing, can defend herself in melee, powerful ultimate.','Slow, short heal range, Creation Rebirth costs her health.','Brawls and close-quarters fights.','Long-range snipers and heroes who keep her out of range.']},
+{id:'rengoku',sn:'Rengoku',n:'Kyojuro Rengoku',t:'The Flame Pillar',c:'Defense',s:'Guardian, Zoning',d:3,k:'炎',col:'#ff7a1a',a:'Demon Slayer',
+ov:'A blazing swordsman who treats protecting others as a calling. He holds the line with Flame Breathing, scorching everything that gets close and carving a path for his teammates.',
+q:'“Stay behind me. I’ll keep the fire between you and them.”',hp:'575',ar:'None',sp:'5.8 m/s',mv:'Double jump, short flame dash after jumping',
+ab:[['LMB','Flame Breathing Slashes','Melee combo · 40 per slash (3-hit chain) · 0.45 s · 3 m · ignites 5/s for 3 s','Sweeping blade strikes trailing fire that sticks to anything they touch.'],
+['RMB','Fourth Form, Blooming Flame Undulation','Stance · blocks 70% of frontal damage, ignites melee attackers · hold 2.5 s · 6 s cooldown','A spinning wheel of flame that turns aside incoming fire.'],
+['Shift','Fifth Form, Flame Tiger','Mobility · 12 m charge, 60 damage, ignites enemies in his path · 8 s cooldown','A roaring tiger of flame that closes the distance in an instant.'],
+['E','Second Form, Rising Scorching Sun','Damage / control · 55 damage + 2 m launch · 6 m · 9 s cooldown','A rising crescent of fire that breaks up a push.'],
+['Q','Ninth Form, Purgatory','3,800 energy · 1.0 s cast · 20 m charge · lane lasts 6 s','Charges for 200 damage and leaves a flame lane: allies inside take 30% less damage and enemies inside burn. Counter: a visible wind-up, enemies can sidestep, a stun cancels it, and the lane is a fixed location.']],
+ps:[['Unwavering Heart','Slow and stun durations on Rengoku are reduced by 25%.'],['Flame Breathing','Burning enemies take 10% more damage from Rengoku.']],
+tu:[['Ember Bloom','frieren','Anchor','When Frieren’s Flower Field is cast over Rengoku’s Flame Tiger trail, it becomes a Blossom Flame zone: allies inside gain +15% damage and heal 35 per second, and it lasts 3 s longer.']],
+pl:['Strong frontline, great at holding a lane, ignites build steady pressure.','Limited mobility outside Flame Tiger, committed to the charge for his ultimate.','Melee flankers and heroes who rely on tight corridors.','Long-range poke and heroes who kite him.']},
+{id:'frieren',n:'Frieren',t:'The Mage Who Outlived Legends',c:'Support',s:'Buff, Barrier',d:4,k:'魔',col:'#f2f7ff',a:'Frieren: Beyond Journey’s End',
+ov:'A thousand-year-old elf mage who collects spells the way others collect keepsakes. She shields allies, heals them, and when it matters, fires the piercing Zoltraak that has felled demons.',
+q:'“Magic isn’t about power. It’s knowing which spell to use.”',hp:'250',ar:'None',sp:'6.0 m/s',mv:'Double jump, levitate (hold jump to hover for up to 2 s)',
+ab:[['LMB','Zoltraak','Piercing beam · 28 per shot (pierces one enemy) · 3/s · 10 ammo · 1.6 s reload · 40 m','A concentrated mana beam that punches through a target and hits the one behind.'],
+['RMB','Healing Magic','Healing projectile · 80 on the target, 40 to allies within 3 m · 25 m · 4 s cooldown','A gentle orb of light that mends the first ally it reaches.'],
+['Shift','Defensive Barrier','Shield · absorbs 200 damage and blocks one crowd control effect · 5 s · 20 m · 12 s cooldown','A precise defensive spell, cast before the hit lands.'],
+['E','Flower Field Magic','Healing zone · allies regenerate 30 per second and move 10% faster · 6 m · 6 s · 14 s cooldown','A spell collected for its beauty, which turns out to be useful in a fight.'],
+['F','Mana Suppression','Stealth · invisible to enemy scans and reveals, cannot be marked · 5 s · 16 s cooldown','Years of practice, and the best counter to a Scout’s eyes.'],
+['Q','Full Mana Release','4,000 energy · 1.0 s cast · 8 s · 20 m radius','Allies within 20 m gain +20% damage and +15% faster cooldown recovery; Zoltraak pierces all enemies and uses no ammo. Counter: she is revealed to all enemies through walls and cannot use Mana Suppression; a stun cancels the cast.']],
+ps:[['Spell Collector','Using three different abilities within 8 s grants Frieren 10% ultimate energy.'],['Mana Efficiency','Her shields and healing effects last 15% longer.']],
+tu:[['Ember Bloom','rengoku','Receiver','When Flower Field is cast over Rengoku’s Flame Tiger trail, it becomes a Blossom Flame zone: allies inside gain +15% damage and heal 35 per second, and it lasts 3 s longer.']],
+pl:['Flexible heals and shields, counters Scout heroes, strong team-wide ultimate.','Low health, many cooldowns to juggle, loud ultimate.','Scout-heavy teams and teams that rely on tracking and marking.','Flankers who ignore her barrier and burst damage that focuses her down.']}];
+
+// Heroes only appear on the site once their art is listed in IMG above.
+for(let i=H.length-1;i>=0;i--)if(!IMG[H[i].id])H.splice(i,1);
