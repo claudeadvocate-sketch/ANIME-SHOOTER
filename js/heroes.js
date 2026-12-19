@@ -257,6 +257,20 @@ const IMG={
   "tu": [
    "assets/icons/jiro-teamup-1.png"
   ]
+ },
+ "erza": {
+  "card": "assets/cards/erza.webp",
+  "prof": "assets/profiles/erza.webp",
+  "ic": [
+   "assets/icons/erza-ability-1.png",
+   "assets/icons/erza-ability-2.png",
+   "assets/icons/erza-ability-3.png",
+   "assets/icons/erza-ability-4.png",
+   "assets/icons/erza-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/erza-teamup-1.png"
+  ]
  }
 };
 const H=[
@@ -459,7 +473,18 @@ ab:[['LMB','Earphone Jack Strikes','Extended melee · 30 per strike · 0.4 s · 
 ['Q','Heartbeat Surround, Full Volume','3,600 energy · 1.0 s cast · 6 s · 15 m radius','Enemies in range take 120 damage over the duration, are revealed through walls, and have their aim shaken by 25%. Counter: she is rooted, enemies can leave the radius, a stun cancels the cast, and killing her ends it.']],
 ps:[['Superior Hearing','Enemy footsteps within 25 m show as faint ripples for Jiro only.'],['Resilient Rhythm','Sonic and stun effects against her are 25% shorter.']],
 tu:[['Sound Barrage','izuku','Anchor','When Jiro’s Echo Pulse reveals an enemy, Izuku’s Delaware Smash on that enemy deals +25% damage and stuns for 0.5 s.']],
-pl:['Strong audio intel, good disruption, rewards patient listening.','Sonar misses quiet enemies, her cables need her to be close, ultimate leaves her rooted.','Heroes who flank loudly and brawl in confined spaces.','Stealth heroes who move carefully and long-range snipers.']}];
+pl:['Strong audio intel, good disruption, rewards patient listening.','Sonar misses quiet enemies, her cables need her to be close, ultimate leaves her rooted.','Heroes who flank loudly and brawl in confined spaces.','Stealth heroes who move carefully and long-range snipers.']},
+{id:'erza',n:'Erza Scarlet',t:'Titania, the Fairy Queen',c:'Defense',s:'Armor, Versatility',d:4,k:'鎧',col:'#d9304f',a:'Fairy Tail',
+ov:'A fierce knight who swaps armor and weapons in an instant, leading from the frontline with a sword and a stern gaze. She protects her guild with plate and steel, and strikes hard when anyone steps out of line.',
+q:'“Give them everything you’ve got. I’ll cover the rest.”',hp:'600',ar:'None',sp:'5.8 m/s',mv:'Double jump',
+ab:[['LMB','Requip Blade','Melee combo · 40 per slash (3-hit chain) · 0.45 s · 3 m','A clean three-hit sword combo from a swordswoman who has made every cut count.'],
+['RMB','Adamantine Armor','Stance · blocks 70% of frontal damage, knockback immunity, 30% slower · hold 3 s · 8 s cooldown','She swaps into heavy plate and becomes an immovable wall.'],
+['Shift','Heaven’s Wheel, Circle Sword','Damage / zoning · ring of 8 swords deals 20 per second to every enemy inside · 5 m radius · 4 s · 10 s cooldown','A whirling ring of steel that clears the space around her.'],
+['E','Flame Empress Armor','Self-buff · +20% damage, slashes ignite enemies for 5 per second for 3 s · 6 s · 12 s cooldown','She re-equips in a flash of red and her blade burns hot.'],
+['Q','Purgatory Armor','3,800 energy · 1.0 s cast · 8 s · 4 m radius smashes','Equips the massive Purgatory Armor and mace: 400 temporary health and knockback immunity; melee hits deal 100 area damage and slow enemies by 20%. Counter: she moves 15% slower, her hitbox grows 20%, breaking the temporary health ends it early, a stun cancels the cast, and she is Spent for 2 s afterward.']],
+ps:[['Requip Mastery','Swapping armors (using Adamantine Armor or Flame Empress Armor) grants a 50-health shield for 3 s.'],['Knight’s Honor','When Erza blocks damage with Adamantine Armor, she gains 10% of the blocked damage as ultimate energy.']],
+tu:[['Guardian’s Promise','anya','Anchor','While Anya stands within 6 m of Erza, Anya takes 25% less damage. When Anya’s Mind Read reveals an enemy, Erza’s Circle Sword cooldown is reduced by 2 s and her next slash on that enemy deals +15% damage.']],
+pl:['Versatile frontline with defensive and offensive options, strong ultimate, great at zoning.','Slower while armored, many cooldowns to juggle, vulnerable during the ultimate cast.','Brawlers and melee heroes who need to get close.','Long-range poke and hitscan that her armor stance cannot cover.']}];
 
 // Heroes only appear on the site once their art is listed in IMG above.
 for(let i=H.length-1;i>=0;i--)if(!IMG[H[i].id])H.splice(i,1);
