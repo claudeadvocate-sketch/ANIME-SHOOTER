@@ -214,6 +214,21 @@ const IMG={
   "tu": [
    "assets/icons/frieren-teamup-1.png"
   ]
+ },
+ "izuku": {
+  "card": "assets/cards/izuku.webp",
+  "prof": "assets/profiles/izuku.webp",
+  "ic": [
+   "assets/icons/izuku-ability-1.png",
+   "assets/icons/izuku-ability-2.png",
+   "assets/icons/izuku-ability-3.png",
+   "assets/icons/izuku-ability-4.png",
+   "assets/icons/izuku-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/izuku-teamup-1.png",
+   "assets/icons/izuku-teamup-2.png"
+  ]
  }
 };
 const H=[
@@ -383,7 +398,18 @@ ab:[['LMB','Zoltraak','Piercing beam · 28 per shot (pierces one enemy) · 3/s �
 ['Q','Full Mana Release','4,000 energy · 1.0 s cast · 8 s · 20 m radius','Allies within 20 m gain +20% damage and +15% faster cooldown recovery; Zoltraak pierces all enemies and uses no ammo. Counter: she is revealed to all enemies through walls and cannot use Mana Suppression; a stun cancels the cast.']],
 ps:[['Spell Collector','Using three different abilities within 8 s grants Frieren 10% ultimate energy.'],['Mana Efficiency','Her shields and healing effects last 15% longer.']],
 tu:[['Ember Bloom','rengoku','Receiver','When Flower Field is cast over Rengoku’s Flame Tiger trail, it becomes a Blossom Flame zone: allies inside gain +15% damage and heal 35 per second, and it lasts 3 s longer.']],
-pl:['Flexible heals and shields, counters Scout heroes, strong team-wide ultimate.','Low health, many cooldowns to juggle, loud ultimate.','Scout-heavy teams and teams that rely on tracking and marking.','Flankers who ignore her barrier and burst damage that focuses her down.']}];
+pl:['Flexible heals and shields, counters Scout heroes, strong team-wide ultimate.','Low health, many cooldowns to juggle, loud ultimate.','Scout-heavy teams and teams that rely on tracking and marking.','Flankers who ignore her barrier and burst damage that focuses her down.']},
+{id:'izuku',sn:'Izuku',n:'Izuku Midoriya',t:'The Successor',c:'Assault',s:'Mobility, Burst',d:3,k:'継',col:'#1fe07a',a:'My Hero Academia',
+ov:'A determined hero-in-training who inherited a power far too big for his body. He builds momentum with Full Cowl, darts across rooftops, and lands a single devastating Smash, at a cost to his own bones.',
+q:'“I can’t save anyone by holding back. Here I come!”',hp:'275',ar:'None',sp:'6.5 m/s',mv:'Double jump, wall-bounce',
+ab:[['LMB','Full Cowl Strikes','Melee combo · 34 per hit (3-hit chain) · 0.35 s · 2.5 m','Each hit builds 1 Power stack (max 5, decays after 4 s). Fast, reinforced strikes that charge up his next big hit.'],
+['RMB','Delaware Smash','Projectile · 55 + 10 per Power stack consumed · 25 m · 6 s cooldown · costs 15 self-damage (cannot kill him)','A flick of compressed air that hits like a cannonball, though it never comes free.'],
+['Shift','Smash Leap','Mobility / damage · 14 m · 2 charges · 8 s each · landing shockwave 30 damage in 3 m','Rockets across the map in a single bound and lands in the middle of the fight.'],
+['E','Full Cowl','Self-buff · +25% movement speed, +20% damage · 6 s · drains 5 health per second (cannot kill him) · 12 s cooldown','Green lightning crackles across his body. Faster and stronger, but his body pays for it.'],
+['Q','United States of Smash','3,600 energy · 1.0 s cast · 15 m cone','Releases a massive shockwave: 250 damage to every enemy in the cone and launches them back 8 m. Counter: a loud, glowing 1.0 s charge, any stun cancels it, enemies can dodge outside the cone, and afterward he is Overloaded for 3 s (no abilities, takes 25% more damage).']],
+ps:[['Plus Ultra','Below 30% health, Izuku gains +15% movement speed and 10% lifesteal.'],['Analysis Notebook','Dealing damage to an enemy shows their ability cooldowns to Izuku for 4 s.']],
+tu:[['Zero-Gravity Smash','uraraka','Attacker','While Izuku is inside Float Zone or under Weightless Ally, Smash Leap’s range increases by 50%, his next Delaware Smash deals +40% damage, and Float Zone lasts 2 s longer.'],['Sound Barrage','jiro','Attacker','When Jiro’s Echo Pulse reveals an enemy, Izuku’s Delaware Smash on that enemy deals +25% damage and stuns for 0.5 s.']],
+pl:['Fast, hard-hitting, great at diving backlines and finishing isolated targets.','Self-damage punishes sloppy play, low health, long recovery after his ultimate.','Backline supports and heroes with slow reactions.','Poke damage and crowd control that stops his approach.']}];
 
 // Heroes only appear on the site once their art is listed in IMG above.
 for(let i=H.length-1;i>=0;i--)if(!IMG[H[i].id])H.splice(i,1);
