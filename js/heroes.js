@@ -229,6 +229,20 @@ const IMG={
    "assets/icons/izuku-teamup-1.png",
    "assets/icons/izuku-teamup-2.png"
   ]
+ },
+ "uraraka": {
+  "card": "assets/cards/uraraka.webp",
+  "prof": "assets/profiles/uraraka.webp",
+  "ic": [
+   "assets/icons/uraraka-ability-1.png",
+   "assets/icons/uraraka-ability-2.png",
+   "assets/icons/uraraka-ability-3.png",
+   "assets/icons/uraraka-ability-4.png",
+   "assets/icons/uraraka-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/uraraka-teamup-1.png"
+  ]
  }
 };
 const H=[
@@ -409,7 +423,18 @@ ab:[['LMB','Full Cowl Strikes','Melee combo · 34 per hit (3-hit chain) · 0.35 
 ['Q','United States of Smash','3,600 energy · 1.0 s cast · 15 m cone','Releases a massive shockwave: 250 damage to every enemy in the cone and launches them back 8 m. Counter: a loud, glowing 1.0 s charge, any stun cancels it, enemies can dodge outside the cone, and afterward he is Overloaded for 3 s (no abilities, takes 25% more damage).']],
 ps:[['Plus Ultra','Below 30% health, Izuku gains +15% movement speed and 10% lifesteal.'],['Analysis Notebook','Dealing damage to an enemy shows their ability cooldowns to Izuku for 4 s.']],
 tu:[['Zero-Gravity Smash','uraraka','Attacker','While Izuku is inside Float Zone or under Weightless Ally, Smash Leap’s range increases by 50%, his next Delaware Smash deals +40% damage, and Float Zone lasts 2 s longer.'],['Sound Barrage','jiro','Attacker','When Jiro’s Echo Pulse reveals an enemy, Izuku’s Delaware Smash on that enemy deals +25% damage and stuns for 0.5 s.']],
-pl:['Fast, hard-hitting, great at diving backlines and finishing isolated targets.','Self-damage punishes sloppy play, low health, long recovery after his ultimate.','Backline supports and heroes with slow reactions.','Poke damage and crowd control that stops his approach.']}];
+pl:['Fast, hard-hitting, great at diving backlines and finishing isolated targets.','Self-damage punishes sloppy play, low health, long recovery after his ultimate.','Backline supports and heroes with slow reactions.','Poke damage and crowd control that stops his approach.']},
+{id:'uraraka',n:'Ochaco Uraraka',t:'The Zero-Gravity Heroine',c:'Support',s:'Buff, Control',d:3,k:'浮',col:'#ff9f80',a:'My Hero Academia',
+ov:'A cheerful hero-in-training who can make anything float with a touch of her fingertips. She lifts allies out of danger, sends enemies drifting helplessly, and brings the sky crashing down when things get serious.',
+q:'“Up we go! Don’t worry, I’ve got you!”',hp:'250',ar:'None',sp:'6.2 m/s',mv:'Double jump, float (hold jump to hover for up to 1.5 s)',
+ab:[['LMB','Debris Toss','Projectile · 22 per piece · 3.5/s · 14 ammo · 1.6 s reload · 35 m','Rubble touched by her fingertips, thrown with surprising accuracy.'],
+['RMB','Zero Gravity Palm','Projectile / debuff · target drifts up 2 m, cannot sprint, 30% slow for 2 s · 25 m · 9 s cooldown','A single touch and the target loses their footing completely.'],
+['Shift','Weightless Ally','Buff · ally gains +30% movement speed, hovers for 2 s, takes 15% less knockback · 5 s · 25 m · 10 s cooldown','She lightens a teammate so they can reach the fight faster, or escape it.'],
+['E','Float Zone','Buff / zone · 6 m radius · allies +10% damage and +15% speed, enemies slowed 25% and cannot jump · 5 s · 14 s cooldown','The whole point of a battlefield is that everyone has to stand on it, until she says otherwise.'],
+['Q','Meteor Shower','3,800 energy · 1.2 s cast · 6 s · 14 m radius','Debris floats up, then crashes down in waves: enemies take 120 damage over the duration and are slowed 30%, allies gain +15% movement speed. Counter: a clearly telegraphed cast, enemies can leave the zone, a stun cancels it, and she is Nauseous for 3 s after (no abilities).']],
+ps:[['Gravity Control','Allies affected by her buffs take 15% less knockback.'],['Quirk Strain','Using three abilities within 8 s makes her Queasy (−15% movement speed for 3 s) but grants 10% ultimate energy.']],
+tu:[['Zero-Gravity Smash','izuku','Anchor','While Izuku is inside Float Zone or under Weightless Ally, Smash Leap’s range increases by 50%, his next Delaware Smash deals +40% damage, and Float Zone lasts 2 s longer.']],
+pl:['Strong team buffs, flexible crowd control, an ultimate that punishes grouped enemies.','Low health, no direct healing, her kit needs good timing to be worth it.','Grouped teams and heroes who rely on mobility.','Flankers who dive her and heroes who ignore crowd control.']}];
 
 // Heroes only appear on the site once their art is listed in IMG above.
 for(let i=H.length-1;i>=0;i--)if(!IMG[H[i].id])H.splice(i,1);
