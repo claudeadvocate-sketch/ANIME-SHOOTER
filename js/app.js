@@ -85,6 +85,12 @@ erza:(c,t,dt,W,T,S,on)=>{const cx=W/2,cy=T*.55,rx=W*.4,ry=W*.24,Q=S.q=S.q||[],Fl
  c.globalCompositeOperation='lighter';Q.forEach(q=>{q.y-=dt*q.v;q.l-=dt/1600;glow(c,q.x,q.y,q.s*3,q.c,Math.max(q.l,0))});S.q=Q.filter(q=>q.l>0);
  Fl.forEach(f=>{f.k+=dt/450;const a=Math.max(0,1-f.k),r=40*Math.min(f.k*3,1);glow(c,f.x,f.y,r,'255,200,120',.8*a);c.fillStyle=`rgba(255,255,255,${a})`;star(c,f.x,f.y,r*1.6,4,.12);c.fill()});S.f=Fl.filter(f=>f.k<1);
  c.globalCompositeOperation='source-over';const ph=t*.0035;for(let i=0;i<8;i++){const a=ph+i*TAU/8,x=cx+Math.cos(a)*rx,y=cy+Math.sin(a)*ry,sc=.75+.25*Math.sin(a);c.save();c.translate(x,y);c.rotate(a+Math.PI/2);c.scale(sc,sc);c.fillStyle='#dfe6f2';c.shadowColor='#fff';c.shadowBlur=8;c.beginPath();c.moveTo(0,-34);c.lineTo(5,-8);c.lineTo(-5,-8);c.closePath();c.fill();c.fillStyle='#e0b84a';c.fillRect(-9,-8,18,3);c.fillRect(-1.5,-5,3,9);c.restore()}},
+anya:(c,t,dt,W,T,S,on)=>{const N=S.n2=S.n2||[],Rg=S.r=S.r||[];S.n=(S.n||0)-dt;if(S.n<=0&&on){S.n=R(140,260);N.push({x:W*R(.1,.9),y:T+8,vx:R(-.08,.08),vy:R(-.75,-.45),a:R(0,TAU),w:R(-.01,.01),l:1})}
+ S.m=(S.m||0)-dt;if(S.m<=0&&on){S.m=R(800,1300);Rg.push({x:W*R(.35,.65),y:T*R(.2,.4),k:0})}
+ S.t=S.t||Array.from({length:14},()=>({x:R(0,W),y:R(0,T),p:R(0,TAU),s:R(5,11)}));
+ c.globalCompositeOperation='lighter';Rg.forEach(g=>{g.k+=dt/1000;const a=Math.max(0,1-g.k);for(let j=0;j<3;j++){const kk=Math.max(0,g.k-j*.12);c.beginPath();c.arc(g.x,g.y,kk*W*.5+1,0,TAU);c.strokeStyle=`rgba(255,120,190,${a*(1-j*.28)})`;c.lineWidth=2.5;c.stroke()}});S.r=Rg.filter(g=>g.k<1);
+ S.t.forEach(s=>{const a=Math.max(0,Math.sin(t*.005+s.p));c.fillStyle=`rgba(255,${210+a*45|0},150,${a})`;star(c,s.x,s.y,s.s*a+1,4,.2);c.fill()});
+ c.globalCompositeOperation='source-over';N.forEach(n=>{n.x+=n.vx*dt;n.y+=n.vy*dt;n.vy+=dt*.0012;n.a+=n.w*dt;n.l-=dt/1800;c.save();c.translate(n.x,n.y);c.rotate(n.a);c.globalAlpha*=Math.min(Math.max(n.l,0)*3,1);c.fillStyle='#d9a864';c.strokeStyle='#8a5a28';c.lineWidth=1.5;c.beginPath();c.ellipse(-4,0,5,3.6,0,0,TAU);c.ellipse(4,0,5,3.6,0,0,TAU);c.fill();c.stroke();c.restore()});S.n2=N.filter(n=>n.l>0&&n.y<T+30)},
 });
 function bind(el,id){const E=FX[id];if(!el||!E)return;let cv,c,raf=0,A=0,on=0,S={},last=0;
  const frame=ts=>{if(!el.isConnected){raf=0;return}const dt=Math.min(ts-last,50);last=ts;A+=((on?1:0)-A)*.12;const W=el.offsetWidth,T=el.offsetHeight;if(cv.width!==W*2){cv.width=W*2;cv.height=T*2}

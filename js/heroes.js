@@ -271,6 +271,20 @@ const IMG={
   "tu": [
    "assets/icons/erza-teamup-1.png"
   ]
+ },
+ "anya": {
+  "card": "assets/cards/anya.webp",
+  "prof": "assets/profiles/anya.webp",
+  "ic": [
+   "assets/icons/anya-ability-1.png",
+   "assets/icons/anya-ability-2.png",
+   "assets/icons/anya-ability-3.png",
+   "assets/icons/anya-ability-4.png",
+   "assets/icons/anya-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/anya-teamup-1.png"
+  ]
  }
 };
 const H=[
@@ -484,7 +498,18 @@ ab:[['LMB','Requip Blade','Melee combo · 40 per slash (3-hit chain) · 0.45 s �
 ['Q','Purgatory Armor','3,800 energy · 1.0 s cast · 8 s · 4 m radius smashes','Equips the massive Purgatory Armor and mace: 400 temporary health and knockback immunity; melee hits deal 100 area damage and slow enemies by 20%. Counter: she moves 15% slower, her hitbox grows 20%, breaking the temporary health ends it early, a stun cancels the cast, and she is Spent for 2 s afterward.']],
 ps:[['Requip Mastery','Swapping armors (using Adamantine Armor or Flame Empress Armor) grants a 50-health shield for 3 s.'],['Knight’s Honor','When Erza blocks damage with Adamantine Armor, she gains 10% of the blocked damage as ultimate energy.']],
 tu:[['Guardian’s Promise','anya','Anchor','While Anya stands within 6 m of Erza, Anya takes 25% less damage. When Anya’s Mind Read reveals an enemy, Erza’s Circle Sword cooldown is reduced by 2 s and her next slash on that enemy deals +15% damage.']],
-pl:['Versatile frontline with defensive and offensive options, strong ultimate, great at zoning.','Slower while armored, many cooldowns to juggle, vulnerable during the ultimate cast.','Brawlers and melee heroes who need to get close.','Long-range poke and hitscan that her armor stance cannot cover.']}];
+pl:['Versatile frontline with defensive and offensive options, strong ultimate, great at zoning.','Slower while armored, many cooldowns to juggle, vulnerable during the ultimate cast.','Brawlers and melee heroes who need to get close.','Long-range poke and hitscan that her armor stance cannot cover.']},
+{id:'anya',n:'Anya Forger',t:'The Little Mind Reader',c:'Scout',s:'Intel, Utility',d:4,k:'心',col:'#ff5c93',a:'Spy x Family',
+ov:'A tiny telepath who hears what everyone is thinking and keeps it entirely to herself, mostly. She reads enemy intentions, warns her team about incoming attacks, and sprints through firefights with a bag of peanuts and a very smug face.',
+q:'“Heh! Anya already knew you were going to do that.”',hp:'250',ar:'None',sp:'6.6 m/s',mv:'Double jump, small hitbox',
+ab:[['LMB','Peanut Toss','Projectile · 20 per peanut · 4/s · 16 ammo · 1.5 s reload · 30 m','Quick snacks launched with surprising force and even more surprising accuracy.'],
+['RMB','Psychic Pulse','Projectile / debuff · 45 damage · 25% slow for 2 s · 25 m · 7 s cooldown','A burst of focused thought that rattles the target and makes them lose their rhythm.'],
+['Shift','Anya Dash','Mobility · 8 m · 2 charges · 7 s each · 0.3 s of invulnerability at the start','A fast, low sprint that slips between shots she knew were coming.'],
+['E','Mind Read','Intel / telepathy · reads up to 3 enemies nearest her crosshair through walls and shows who each is targeting · 25 m · 5 s · 0.5 s cast · 14 s cooldown','She hears the plan before it happens, and the whole team gets the spoiler. It shows position, ultimate charge and current target; enemies get no indicator. A stun interrupts the cast, and killing Anya ends it.'],
+['Q','Waku Waku Mind Map','3,800 energy · 1.2 s cast · 8 s · 20 m radius','Reads every enemy mind in range: all enemies are revealed through walls with their ultimate charge shown, allies deal +20% damage to them and take 15% less damage from them. Counter: Anya takes 40% more damage and moves 50% slower, enemies can leave the radius, a stun cancels the cast, and killing her ends it.']],
+ps:[['Mind Reader','Enemies aiming at Anya within 15 m show a warning icon that only she can see.'],['Peanut Power','Landing 5 peanuts in a row without missing grants +20% fire rate for 3 s.']],
+tu:[['Guardian’s Promise','erza','Receiver','While Anya stands within 6 m of Erza, Anya takes 25% less damage. When Anya’s Mind Read reveals an enemy, Erza’s Circle Sword cooldown is reduced by 2 s and her next slash on that enemy deals +15% damage.']],
+pl:['Rich intel on enemy targeting, tiny hitbox, excellent at protecting teammates from focus fire.','Low health, limited number of targets per read, ultimate leaves her slow and fragile.','Flankers and teams that rely on surprise.','Area damage and hitscan snipers.']}];
 
 // Heroes only appear on the site once their art is listed in IMG above.
 for(let i=H.length-1;i>=0;i--)if(!IMG[H[i].id])H.splice(i,1);
