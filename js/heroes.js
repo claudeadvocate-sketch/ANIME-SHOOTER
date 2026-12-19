@@ -243,6 +243,20 @@ const IMG={
   "tu": [
    "assets/icons/uraraka-teamup-1.png"
   ]
+ },
+ "jiro": {
+  "card": "assets/cards/jiro.webp",
+  "prof": "assets/profiles/jiro.webp",
+  "ic": [
+   "assets/icons/jiro-ability-1.png",
+   "assets/icons/jiro-ability-2.png",
+   "assets/icons/jiro-ability-3.png",
+   "assets/icons/jiro-ability-4.png",
+   "assets/icons/jiro-ability-5.png"
+  ],
+  "tu": [
+   "assets/icons/jiro-teamup-1.png"
+  ]
  }
 };
 const H=[
@@ -434,7 +448,18 @@ ab:[['LMB','Debris Toss','Projectile · 22 per piece · 3.5/s · 14 ammo · 1.6 
 ['Q','Meteor Shower','3,800 energy · 1.2 s cast · 6 s · 14 m radius','Debris floats up, then crashes down in waves: enemies take 120 damage over the duration and are slowed 30%, allies gain +15% movement speed. Counter: a clearly telegraphed cast, enemies can leave the zone, a stun cancels it, and she is Nauseous for 3 s after (no abilities).']],
 ps:[['Gravity Control','Allies affected by her buffs take 15% less knockback.'],['Quirk Strain','Using three abilities within 8 s makes her Queasy (−15% movement speed for 3 s) but grants 10% ultimate energy.']],
 tu:[['Zero-Gravity Smash','izuku','Anchor','While Izuku is inside Float Zone or under Weightless Ally, Smash Leap’s range increases by 50%, his next Delaware Smash deals +40% damage, and Float Zone lasts 2 s longer.']],
-pl:['Strong team buffs, flexible crowd control, an ultimate that punishes grouped enemies.','Low health, no direct healing, her kit needs good timing to be worth it.','Grouped teams and heroes who rely on mobility.','Flankers who dive her and heroes who ignore crowd control.']}];
+pl:['Strong team buffs, flexible crowd control, an ultimate that punishes grouped enemies.','Low health, no direct healing, her kit needs good timing to be worth it.','Grouped teams and heroes who rely on mobility.','Flankers who dive her and heroes who ignore crowd control.']},
+{id:'jiro',n:'Kyoka Jiro',t:'The Sound Hunter',c:'Scout',s:'Sound, Disruption',d:3,k:'響',col:'#b8ff3d',a:'My Hero Academia',
+ov:'A laid-back rocker whose earphone jacks listen to heartbeats and carry sound waves like weapons. She reads the battlefield by ear, and when she turns the volume up, the whole fight has to listen.',
+q:'“Mic check. I can hear every one of you.”',hp:'275',ar:'None',sp:'6.4 m/s',mv:'Double jump, silent footsteps',
+ab:[['LMB','Earphone Jack Strikes','Extended melee · 30 per strike · 0.4 s · 8 m','Long cables lash out and hit the first enemy in line, then snap back.'],
+['RMB','Heartbeat Distortion','Direct attack · 70 damage · plugs into an enemy within 10 m and shakes their aim by 30% for 3 s · 9 s cooldown','She plugs into the target and sends their own heartbeat back at them at full volume.'],
+['Shift','Bass Dash','Mobility · 10 m · 2 charges · 7 s each · knocks back enemies near the start point','A bass-heavy burst launches her across the floor.'],
+['E','Echo Pulse','Intel / sonar · reveals noisy enemies through walls · 30 m radius · 4 s · 0.5 s cast · 13 s cooldown','The whole team sees position and health of enemies who sprint, shoot or use abilities; crouching or standing still stays hidden. Enemies get a faint ping and a ring beneath them, and a stun interrupts the cast.'],
+['Q','Heartbeat Surround, Full Volume','3,600 energy · 1.0 s cast · 6 s · 15 m radius','Enemies in range take 120 damage over the duration, are revealed through walls, and have their aim shaken by 25%. Counter: she is rooted, enemies can leave the radius, a stun cancels the cast, and killing her ends it.']],
+ps:[['Superior Hearing','Enemy footsteps within 25 m show as faint ripples for Jiro only.'],['Resilient Rhythm','Sonic and stun effects against her are 25% shorter.']],
+tu:[['Sound Barrage','izuku','Anchor','When Jiro’s Echo Pulse reveals an enemy, Izuku’s Delaware Smash on that enemy deals +25% damage and stuns for 0.5 s.']],
+pl:['Strong audio intel, good disruption, rewards patient listening.','Sonar misses quiet enemies, her cables need her to be close, ultimate leaves her rooted.','Heroes who flank loudly and brawl in confined spaces.','Stealth heroes who move carefully and long-range snipers.']}];
 
 // Heroes only appear on the site once their art is listed in IMG above.
 for(let i=H.length-1;i>=0;i--)if(!IMG[H[i].id])H.splice(i,1);
